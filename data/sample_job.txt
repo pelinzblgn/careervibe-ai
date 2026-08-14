@@ -1,0 +1,16 @@
+Junior AI / Software Engineer
+
+Aranan Nitelikler:
+- Python ve SQL ile uygulama geliştirme deneyimi
+- Pandas, NumPy ve scikit-learn bilgisi
+- Machine Learning temellerine hakimiyet
+- Git / GitHub çalışma akışı
+- REST API bilgisi
+- Docker bilgisi tercih sebebidir
+- Takım çalışmasına ve çevik geliştirme süreçlerine yatkınlık
+
+Sorumluluklar:
+- Veri hazırlama ve analiz süreçlerinde görev almak
+- ML modellerinin prototiplerini geliştirmek
+- Teknik dokümantasyon hazırlamak
+- Yazılım ekibiyle birlikte API entegrasyonları yapmak

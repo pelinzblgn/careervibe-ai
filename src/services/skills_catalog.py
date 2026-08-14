@@ -1,0 +1,30 @@
+SKILLS = [
+    "Python", "C", "C++", "C#", "Java", "JavaScript", "TypeScript", "Go", "Rust",
+    "SQL", "HTML", "CSS", "React", "Angular", "Vue", "Node.js", "Django", "Flask",
+    "FastAPI", ".NET", "Spring", "Git", "GitHub", "Linux", "Docker", "Kubernetes",
+    "AWS", "Azure", "GCP", "REST API", "GraphQL", "PostgreSQL", "MySQL", "SQLite",
+    "MongoDB", "Redis", "Pandas", "NumPy", "scikit-learn", "TensorFlow", "PyTorch",
+    "Keras", "OpenCV", "NLP", "LLM", "Machine Learning", "Deep Learning",
+    "Data Analysis", "Data Visualization", "Power BI", "Tableau", "Excel",
+    "Spark", "Kafka", "Airflow", "MLOps", "CI/CD", "Agile", "Scrum", "Jira",
+    "Unit Testing", "Pytest", "OOP", "Design Patterns", "Microservices",
+    "Embedded Systems", "STM32", "Arduino", "ESP32", "UART", "I2C", "SPI",
+    "RS-485", "CAN", "GitLab", "Computer Vision", "Prompt Engineering",
+]
+
+SKILL_ALIASES = {
+    "C++": ["cplusplus"],
+    "C#": ["csharp"],
+    ".NET": ["dotnet", "asp.net", "aspnet"],
+    "Node.js": ["nodejs", "node js"],
+    "REST API": ["rest", "restful api", "restful"],
+    "scikit-learn": ["sklearn", "scikit learn"],
+    "Machine Learning": ["machine-learning", "ml"],
+    "Deep Learning": ["deep-learning", "dl"],
+    "Data Analysis": ["data analytics", "veri analizi", "veri analitiği"],
+    "Computer Vision": ["görüntü işleme", "image processing"],
+    "Prompt Engineering": ["prompt mühendisliği"],
+    "Embedded Systems": ["gömülü sistemler", "embedded system"],
+    "CI/CD": ["ci cd", "continuous integration", "continuous delivery"],
+    "RS-485": ["rs485", "rs 485"],
+}
